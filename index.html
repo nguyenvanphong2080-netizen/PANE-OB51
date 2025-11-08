@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Đăng nhập và Menu 4D</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="login-screen" class="screen active">
+    <h2>Đăng nhập</h2>
+    <input type="password" id="key-input" placeholder="Nhập key" />
+    <button id="login-btn">Đăng nhập</button>
+    <div id="loading" class="hidden">Loading kiểm tra máy...</div>
+    <div id="login-msg"></div>
+  </div>
+
+  <div id="menu-screen" class="screen">
+    <h2>Menu Giao Diện 4D</h2>
+
+    <div id="switch-container">
+      <label class="switch-label">Bật công tắc cử chỉ vuốt:</label>
+      <label class="switch">
+        <input type="checkbox" id="gesture-switch" />
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div id="menu-buttons">
+      <button class="menu-btn" data-feature="aimlock">🎯 AIMLOCK <span class="status">OFF</span></button>
+      <button class="menu-btn" data-feature="aimbot">🤖 AIMBOT <span class="status">OFF</span></button>
+      <button class="menu-btn" data-feature="sensitivity">🎚️ SENSITIVITY <span class="status">OFF</span></button>
+      <button class="menu-btn" data-feature="nhay">⚡ NHẠY <span class="status">OFF</span></button>
+      <button class="menu-btn" data-feature="bam-dau">🧲 BÁM ĐẦU <span class="status">OFF</span></button>
+      <button class="menu-btn" data-feature="norecoi">🔫 NORECOI <span class="status">OFF</span></button>
+    </div>
+
+    <div id="status-msg" class="hidden">Chức năng đang chạy...</div>
+    <div id="success-msg" class="hidden">Thông báo: Chạy thành công!</div>
+
+    <div id="contact">
+      <p>Liên hệ: <strong>Phong Rose</strong></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
